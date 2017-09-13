@@ -12,7 +12,7 @@ For my critique, I chose [hollowdocumentary](http://hollowdocumentary.com/). Hol
 ## ANALYSIS
 
 After reviewing many websites, I chose this interactive because I am interested in history and society, I want to learn what individuals experience the changes of time and environment, and how people face the changes beyond their control. This interactive fascinated me both by its design and content.
-I was impressed by the visual effect when I first browsed the website, the form of interactive documentary was a total novelty to me, rather than traditional static display of images and texts, I love the interactive experience which combines video portraits, data visualizations, photography, soundscapes, community-generated content and grassroots mapping to bring these stories to life online. The combination is very rich and varied, which fixed my eyes on it all the way to the end. 
+I was impressed by the visual effect when I first browsed the website, the form of interactive documentary was a total novelty to me, rather than traditional static display of images and text, I love the interactive experience which combines video portraits, data visualizations, photography, soundscapes, community-generated content and grassroots mapping to bring these stories to life online. The combination is very rich and varied, which fixed my eyes on it all the way to the end. 
 
 The varied forms of expression are very conducive to the content of the community. The background information I found says nearly twenty of the town's residents contributed short films, which range in topic from economic and infrastructure challenges to social and health issues. They are small-business owners, youth groups, coal miners, activists, high school students, fitness instructors and non-profit sector workers, they have different profile, life style and point of view. I think the author found an excellent way to organize these rich resources, the documentaries were made like colorful collages, which represent a vivid and comprehensive image of the whole community.
 
@@ -30,7 +30,7 @@ I also found that this website is not asynchronous loading, but synchronous load
 ![](https://github.com/LangQin0301/hello-world/blob/master/ages.png)
 
 
-For me, The most interesting part is the working mechanism of the website. The author uses Javascript to monitor the reader's behavior of scrolling, once it notices the scrolling, Javascript will load the next image. Every image has pre-designed CSS (as the following image) and corresponding texts, together they present the visual effect as a whole.
+For me, The most interesting part is the working mechanism of the website. The author uses Javascript to monitor the reader's behavior of scrolling, once it notices the scrolling, Javascript will load the next image. Every image has pre-designed CSS (as the following image) and corresponding text, together they present the visual effect as a whole.
 
 
 ![](https://github.com/LangQin0301/hello-world/blob/master/css.png)
