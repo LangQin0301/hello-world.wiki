@@ -34,6 +34,6 @@ From ["built with"](http://builtwith.com/?http%3a%2f%2fwww.nytimes.com%2fproject
 
 ## IMAGE
 
-![Hollow-An interactive Documentary](![](http://hollowdocumentary.com/))
+![Hollow-An interactive Documentary](hello-world/5.png)
 
 **Source for graphic**: Hollow project team, [Hollow-An interactive Documentary](http://hollowdocumentary.com/).
