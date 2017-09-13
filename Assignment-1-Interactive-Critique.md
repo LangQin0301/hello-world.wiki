@@ -24,7 +24,7 @@ From inspecting element on the site, I can see that it uses a combination of Jav
 ![](https://github.com/LangQin0301/hello-world/blob/master/js.png)
 
 
-I also found that this website is not asynchronous loading, but synchronous loading, hence there is a relatively long time of loading process when the reader opens the website, this process costs most of its time to download a bunch of pictures, as we can see from its > Sources, every file of the age has 20+ pictures. I think the synchronous loading is very conducive to the narrative form of the website, it provides a consistent and fluent user experience, even though the reader has to wait for several seconds at the beginning.
+I also found that this website is not asynchronous loading, but synchronous loading, hence there is a relatively long time of loading process when the reader opens the website, this process costs most of its time to download a bunch of pictures, as we can see from its > Sources, every file of the age has 20+ pictures (as the following image). I think the synchronous loading is very conducive to the narrative form of the website, it provides a consistent and fluent user experience, even though the reader has to wait for several seconds at the beginning.
 
 
 ![](https://github.com/LangQin0301/hello-world/blob/master/ages.png)
