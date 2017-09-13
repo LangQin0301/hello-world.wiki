@@ -36,7 +36,7 @@ For me, The most interesting part is the working mechanism of the website. The a
 ![](https://github.com/LangQin0301/hello-world/blob/master/css.png)
 
 
-This design is very time and energy consuming, I can see much effort and passion of the author and the whole team, they devoted themselves to document and present the lives of these common people and their puny history which could have been forgotten. I am touched.
+This design is very time and energy consuming, but the effect is outstanding. I can see much effort and passion of the author and the whole team, they devoted themselves to document and present the lives of these common people and their puny history which could have been forgotten. I am touched.
 
 
 
