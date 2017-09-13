@@ -50,7 +50,7 @@ This design is very time and energy consuming, but the effect is outstanding. I 
 
 ![](https://github.com/LangQin0301/hello-world/blob/master/2.png)
 ![](https://github.com/LangQin0301/hello-world/blob/master/3.png)
-![](https://github.com/LangQin0301/hello-world/blob/master/4.png)
+![](https://github.com/LangQin0301/hello-world/blob/master/coal.png)
 ![](https://github.com/LangQin0301/hello-world/blob/master/5.png)
 ![](https://github.com/LangQin0301/hello-world/blob/master/code.png)
 
