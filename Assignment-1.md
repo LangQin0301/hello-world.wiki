@@ -15,7 +15,7 @@ I was impressed by the visual effect when I first browsed the website, the form 
 
 I think the varied forms of expression are very conducive to the content, the background information I found says nearly twenty of the town's residents contributed short films, which range in topic from economic and infrastructure challenges to social and health issues. they are small-business owners, youth groups, coal miners, activists, high school students, fitness instructors and non-profit sector workers, they have different profile, life style and point of view. I think the author found an excellent way to organize these rich resources, the documentaries were made like colorful collages, which represent a vivid and comprehensive image of the whole community.
 
-As the reader scrolls, the content unfolds from different directions, in varied forms, and the sound changes as well. The reader can control the speed of scrolling, move back and forth, so as to have her\his own pace of reading, the author hided more detailed information (including self-introductions, video portraits, credits and links of useful resource) on many pages and left tags as reminders, if the reader click these tags he\she can explore further.
+As the reader scrolls, the content unfolds from different directions, in varied forms, and the sound changes as well. The reader can control the speed of scrolling, move back and forth, so as to have her\his own pace of reading, the author hid more detailed information (including self-introductions, video portraits, credits and links of useful resource) on many pages and left tags as reminders, if the reader click these tags he\she can explore further.
 
 From inspecting element on the site, I can see that it uses UTF-8 character encoding in `<meta charset="utf-8">`
 
@@ -34,6 +34,6 @@ From ["built with"](http://builtwith.com/?http%3a%2f%2fwww.nytimes.com%2fproject
 
 ## IMAGE
 
-![Hollow-An interactive Documentary]()
+![Hollow-An interactive Documentary](![](http://hollowdocumentary.com/))
 
 **Source for graphic**: Hollow project team, [Hollow-An interactive Documentary](http://hollowdocumentary.com/).
