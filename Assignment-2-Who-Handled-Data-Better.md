@@ -33,6 +33,7 @@ I sort the 5 interactive projects from the best-loved to the least-loved as foll
 I like the Pitch Interactive best, firstly it was designed well, the visual effect is so good, which attracted my eyes and attention at first glance. I like that he used animation to present the way in which the drones attacked and caused deaths, which consists with our perceptual intuition and aroused my empathy. But more importantly, the author knew how to use the data to tell a compelling story and how to get people care about this issue. He\she combined the data, the narrative, and the visual design very well, all the elements are very integrated. Through highlighting and comparing the data of different kinds of victims, he\she clearly revealed the fact that how low the success rate of the drones was and how severe the cost was. 
 
 ![Imgur](https://i.imgur.com/4FWwL1W.png)
+**Source for graphics**: Pitch Interactive,[Pitch Interactive](http://drones.pitchinteractive.com)
 
 DroneHits did well too because it shows the geographic information visually, and it shows more data resources, so I could explore more information. But the aesthetic pleasure is relatively lower. Moreover, it didn't make much difference whether I knew where those people died if there was no narrative. I appreciated the effort to accurately locate them, but the author should think about why this is important. The colors on the map are a little bit confusing, I don't know if the different colors refer to different meanings. 
 
@@ -53,11 +54,10 @@ I like Daniel's On Broadway project, I studied Architecture and Urban Design bef
 
 ## RESOURCES
 
+[On Broadway project](http://on-broadway.nyc)
+[YouTube-Learn to code](https://www.youtube.com/watch?v=98ZkbFwV2ZQ)
+[Linda.com](https://www.lynda.com)
+![Imgur](https://imgur.com)
 
 
 
-## IMAGE
-
-
-
-**Source for graphics**: Hollow project team, [Hollow-An interactive Documentary](http://hollowdocumentary.com/).
