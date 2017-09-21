@@ -5,7 +5,7 @@
 
 ## INTRODUCTION
 
-The following interactive projects deal with data about drones. Think about who handled it better:
+The following interactive projects deal with data about drones. 
 
 * Motherboard: http://motherboard.vice.com/read/faa-drone-fines
 * Muckrock: https://www.muckrock.com/drone-census/
@@ -13,9 +13,9 @@ The following interactive projects deal with data about drones. Think about who 
 * A Quiet Disposition: http://aquietdisposition.com/
 * DroneHits: http://dronehits.herokuapp.com/
 
-Why was the one you chose superior? How? What aspects are more or less compelling, what would you say is a better approach to communicating this material?
+The first part of the assignment is to analyze why the one I chose is superior, What aspects are more or less compelling, what I think is a better approach to communicating this material.
 
-Consider the pieces and work shown by the guest lecturer, highlight some aspect of their work that seemed very difficult to you and find some resources online detailing how you would develop skills to support what you find difficult. 
+The second part is to consider the pieces and work shown by the guest lecturer in last class, highlight some aspect of their work that seemed very difficult to me and find some resources online detailing how I would develop skills to support what you find difficult. 
 
 
 ## ANALYSIS
