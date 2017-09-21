@@ -43,7 +43,7 @@ Motherboard and Muckrock are on the same level, I kind of felt that how FAA fine
 
 A Quiet Disposition, I had no idea what to search if I didn't have any context. Even though the author tells what this website is about, there is no clue where to begin, if I know exactly what I am looking for, why don't I use google? I don't know what's the meaning to show that there are currently 33479 known people, 58938 documents or whatever in the database, they are just numbers. 
 
-To sum up, I think for a designer of data visualization, the first thing he\she need to figure out is what you want to say to the audience, what's your purpose, then try to combine all the elements in the best way that serves the purpose. Humans are always looking for meanings, that's how we understand the world, maybe that's why telling a story is the best way to handle data.
+To sum up, I think for a designer of data visualization, the first thing he\she needs to figure out is what you want to say to the audience, and what your purpose is. Then try to combine all the elements in the best way that serves the purpose. Humans are always looking for meanings, that's how we understand the world and react, that's why I think telling a story is the best way to present data.
 
 ***
 
