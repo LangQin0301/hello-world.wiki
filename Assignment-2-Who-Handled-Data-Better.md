@@ -60,8 +60,8 @@ I like Daniel's On Broadway project, I studied Architecture and Urban Design bef
 
 ## RESOURCES
 
-[On Broadway project](http://on-broadway.nyc)
-[YouTube-Learn to code](https://www.youtube.com/watch?v=98ZkbFwV2ZQ)
-[Linda.com](https://www.lynda.com)
-[Imgur](https://imgur.com)
-[On Demand Tutorials for Github](https://services.github.com/on-demand/intro-to-github/)
+1.[On Broadway project](http://on-broadway.nyc)
+2.[YouTube-Learn to code](https://www.youtube.com/watch?v=98ZkbFwV2ZQ)
+3.[Linda.com](https://www.lynda.com)
+4.[Imgur](https://imgur.com)
+5.[On Demand Tutorials for Github](https://services.github.com/on-demand/intro-to-github/)
