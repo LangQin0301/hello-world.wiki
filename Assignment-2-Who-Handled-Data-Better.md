@@ -38,6 +38,9 @@ A Quiet Disposition, I had no idea what to search if I didn't have any context. 
 
 To sum up, I think for a designer who wants to design an interactive, the first thing he\she need to figure out is what you want to say to the audience, what's your purpose, then try to combine all the elements in the best way that serves the purpose. Humans are always looking for meanings, that's how we understand the world, maybe that's why telling a story is the best way to handle data.
 
+***
+
+I like Daniel's On Broadway project, I studied Architecture and Urban Design before, hence it's always exciting to see a new way to represent life in a modern city, especially from the aspect of the street experience. I am relatively familiar with design and doing research, for me the hardest part is coding. I am fascinated by the interaction between people and data, but I have no foundation of coding at all and don't understand how that works, hence I am almost starting from scratch. We had UX class in last semester so I learned some basic concepts and entry-level skills of HTML and CSS, what I need now is systematic learning of how to code. I found some good resources on Linda, where I can learn HTML, Javascript and Data visualization from series of videos. I used Linda's resource to learn InDesign before and it worked well.
 
 ![Imgur](https://i.imgur.com/jmDCcqj.png)
 
@@ -45,6 +48,7 @@ To sum up, I think for a designer who wants to design an interactive, the first 
 
 
 ## RESOURCES
+
 
 
 
