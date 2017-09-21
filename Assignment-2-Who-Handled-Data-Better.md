@@ -39,9 +39,9 @@ A Quiet Disposition, I had no idea what to search if I didn't have any context. 
 To sum up, I think for a designer who wants to design an interactive, the first thing he\she need to figure out is what you want to say to the audience, what's your purpose, then try to combine all the elements in the best way that serves the purpose. Humans are always looking for meanings, that's how we understand the world, maybe that's why telling a story is the best way to handle data.
 
 
-
-
 ![](https://imgur.com/jmDCcqj)
+
+
 
 
 ## RESOURCES
