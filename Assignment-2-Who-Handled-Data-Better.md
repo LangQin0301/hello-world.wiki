@@ -48,17 +48,20 @@ To sum up, I think for a designer of data visualization, the first thing he\she 
 ***
 
 ![Imgur](https://i.imgur.com/WZCdk0H.png)
+**Source for graphics**: Daniel Goddemeyer,[on-broadway.nyc](http://on-broadway.nyc)
 
-I like Daniel's On Broadway project, I studied Architecture and Urban Design before, hence it's always exciting to see a new way to represent life in a modern city, especially from the aspect of the street experience. I am relatively familiar with design and doing research, for me the hardest part is coding. I am fascinated by the interaction between people and data, but I have no foundation of coding at all and don't understand how that works, hence I am almost starting from scratch. We had UX class in last semester so I learned some basic concepts and entry-level skills of HTML and CSS, what I need now is systematic learning of how to code, and I prefer watching videos to reading books of websites. Then I found some good resources on Linda, where I can learn HTML, Javascript and Data visualization from series of videos. I used Linda's resource to learn InDesign before and it worked well,  I also found a lot of videos on Youtube when I just searched > How to code.
+
+I like Daniel's On Broadway project, I studied Architecture and Urban Design before, hence it's always exciting to see a new way to represent life in a modern city, especially from the aspect of the street experience. I am relatively familiar with design and doing research, for me the hardest part is coding. I am fascinated by the interaction between people and data, but I have no foundation of coding at all and don't understand how that works, hence I am almost starting from scratch. We had UX class in last semester so I learned some basic concepts and entry-level skills of HTML and CSS, what I need now is systematic learning of how to code, and I prefer watching videos to reading books of websites. Then I found some good resources on Lynda, where I can learn HTML, Javascript and Data visualization from series of videos. I used Lynda's resource to learn InDesign before and it worked well,  I also found a lot of videos on Youtube when I just searched > How to code.
 
 ![Imgur](https://i.imgur.com/jmDCcqj.png)
+**Source for graphics**: Lynda,[lynda.com](https://www.lynda.com)
 ![Imgur](https://i.imgur.com/Nnr2Ygh.png)
+**Source for graphics**: Youtube,[Youtube-how to code](https://www.youtube.com/results?search_query=how+to+code)
 
 ## RESOURCES
 
 [On Broadway project](http://on-broadway.nyc)
 [YouTube-Learn to code](https://www.youtube.com/watch?v=98ZkbFwV2ZQ)
 [Linda.com](https://www.lynda.com)
-![Imgur](https://imgur.com)
-
-
+[Imgur](https://imgur.com)
+[On Demand Tutorials for Github](https://services.github.com/on-demand/intro-to-github/)
