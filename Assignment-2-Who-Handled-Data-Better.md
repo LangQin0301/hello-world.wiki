@@ -7,11 +7,11 @@
 
 The following interactive projects deal with data about drones. Think about who handled it better:
 
-Motherboard: http://motherboard.vice.com/read/faa-drone-fines
-Muckrock: https://www.muckrock.com/drone-census/
-Pitch Interactive: http://drones.pitchinteractive.com/
-A Quiet Disposition: http://aquietdisposition.com/
-DroneHits: http://dronehits.herokuapp.com/
+* Motherboard: http://motherboard.vice.com/read/faa-drone-fines
+* Muckrock: https://www.muckrock.com/drone-census/
+* Pitch Interactive: http://drones.pitchinteractive.com/
+* A Quiet Disposition: http://aquietdisposition.com/
+* DroneHits: http://dronehits.herokuapp.com/
 
 Why was the one you chose superior? How? What aspects are more or less compelling, what would you say is a better approach to communicating this material?
 
@@ -22,11 +22,11 @@ Consider the pieces and work shown by the guest lecturer, highlight some aspect 
 
 I sort the 5 interactive projects from the best-loved to the least-loved as follows:
 
-1.[Pitch Interactive](http://drones.pitchinteractive.com)
-2.[DroneHits](http://dronehits.herokuapp.com/)
-3.[Motherboard](https://motherboard.vice.com/en_us/article/xyga8a/faa-drone-fines)
-4.[Muckrock](https://www.muckrock.com/drone-census/)
-5.[A Quiet Disposition](http://aquietdisposition.com)
+1. [Pitch Interactive](http://drones.pitchinteractive.com)
+1. [DroneHits](http://dronehits.herokuapp.com/)
+1. [Motherboard](https://motherboard.vice.com/en_us/article/xyga8a/faa-drone-fines)
+1. [Muckrock](https://www.muckrock.com/drone-census/)
+1. [A Quiet Disposition](http://aquietdisposition.com)
 
 ![Imgur](https://i.imgur.com/z3wsP6u.png)
 **Source for graphics**: Pitch Interactive,[drones.pitchinteractive.com](http://drones.pitchinteractive.com)
@@ -60,8 +60,8 @@ I like Daniel's On Broadway project, I studied Architecture and Urban Design bef
 
 ## RESOURCES
 
-1.[On Broadway project](http://on-broadway.nyc)
-2.[YouTube-Learn to code](https://www.youtube.com/watch?v=98ZkbFwV2ZQ)
-3.[Linda.com](https://www.lynda.com)
-4.[Imgur](https://imgur.com)
-5.[On Demand Tutorials for Github](https://services.github.com/on-demand/intro-to-github/)
+* [On Broadway project](http://on-broadway.nyc)
+* [YouTube-Learn to code](https://www.youtube.com/watch?v=98ZkbFwV2ZQ)
+* [Linda.com](https://www.lynda.com)
+* [Imgur](https://imgur.com)
+* [On Demand Tutorials for Github](https://services.github.com/on-demand/intro-to-github/)
