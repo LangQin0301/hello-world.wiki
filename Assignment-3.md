@@ -8,10 +8,10 @@
 
 After visiting the following platforms for citizen journalism and community activism:
 
-* Reportedly
-* Beautiful Rising
-* Grasswire + Reference article
-* Bellingcat
+* [Reportedly](https://medium.com/reportedly/welcome-to-reported-ly-3363a5fb7ea5)
+* [Beautiful Rising](https://beautifulrising.org)
+* [Grasswire](https://www.grasswire.com) + [Reference article](https://gigaom.com/2014/05/16/grasswire-founder-austen-allred-is-trying-to-build-a-wikipedia-style-platform-for-real-time-news/)
+* [Bellingcat](https://www.bellingcat.com)
 
 I chose Bellingcat to review and write paragraphs of analysis: [Bellingcat](https://www.bellingcat.com)
 
