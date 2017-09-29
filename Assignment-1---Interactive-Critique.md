@@ -54,4 +54,4 @@ This design is very time and energy consuming, but the effect is outstanding. I 
 ![](https://github.com/LangQin0301/hello-world/blob/master/5.png)
 ![](https://github.com/LangQin0301/hello-world/blob/master/code.png)
 
-**Source for graphic**: Hollow project team, [Hollow-An interactive Documentary](http://hollowdocumentary.com/).
+**Source for graphics**: Hollow project team, [Hollow-An interactive Documentary](http://hollowdocumentary.com/).
