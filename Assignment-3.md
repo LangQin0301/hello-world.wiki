@@ -6,7 +6,14 @@
 
 ## INTRODUCTION
 
-After visiting the following platforms for citizen journalism and community activism, I chose Bellingcat to review and write paragraphs of analysis: [Bellingcat](https://www.bellingcat.com)
+After visiting the following platforms for citizen journalism and community activism:
+
+* Reportedly
+* Beautiful Rising
+* Grasswire + Reference article
+* Bellingcat
+
+I chose Bellingcat to review and write paragraphs of analysis: [Bellingcat](https://www.bellingcat.com)
 
 Bellingcat uses open source and social media investigation to investigate a variety of subjects, from Mexican drug lords to conflicts being fought across the world. Bellingcat brings together contributors who specialize in open source and social media investigation, and creates guides and case studies so others may learn to do the same.
 
@@ -14,21 +21,25 @@ Bellingcat uses open source and social media investigation to investigate a vari
 ![Imgur](https://i.imgur.com/PlgChVO.png)
 
 
-
 ## ANALYSIS
+
+I am interested in Bellingcat because I always concern about the authenticity of online information. The blossom of social media is changing the way of producing news, previously only authoritative agencies and professional journalists had the resources and platforms to publicise news, which means they monopolized information sources and they were accountable for their authenticity. But as long as the internet developing, almost everyone has the access to free information and they also become media to generate information. Although information sources are much more abundant today, the authenticity is undermined. Fake news, rumors are ubiquitous, some people fell victim to false information because of credulity, others might become skeptical of everything, moreover, the public opinion is easier to be manipulated by biased information.
+
+The truth is the key to achieve common ground for divided groups of people, otherwise, humans can hardly get united to solve complex problems. I think restoring truth has become a big challenge for all of us, the awareness and ability of investigation are necessary for everyone living in the internet era, we have to be accountable for the truth we want to know. That's why I like Bellingcat's initiative, it provides a platform to show various investigation projects, as well as guides and case studies to teach people the process and techniques to carry on investigations on their own.
+
+Bellingcat takes advantage of open resource and social media to collect information and do further comparison and analysis.For instance, they carefully examined details in a video or a picture, used a search engine to trace back to achieve upper stream and find out the original source, then they can verify the authenticity of the video or the picture.They also combined different tools and techniques depend on different subjects.
+
+I have got used to checking the authenticity of information before I accepted or reflected, and I usually use search engine, most of rumors or fake news are rough so they are easy to be revealed, but some conspiracies might be more complex and hidden deeply, especially when they involved with government and politics, I think this platform will be very helpful when I want to investigate a social issue, it also inspired me various methods to approach data on internet which will benefit my research.
 
 
 ## RESOURCES
 
 
-
-* [MLA](https://owl.english.purdue.edu/owl/resource/747/01/)
-* [APA](https://owl.english.purdue.edu/owl/resource/560/01/)
-
+* [Bellingcat](https://www.bellingcat.com)
+* [Imgur](https://imgur.com/a/q68Cv)
 
 
 ## IMAGE
+![Imgur](https://i.imgur.com/sJzNVsh.png)
 
-![What is Code](https://raw.githubusercontent.com/auremoser/web-coding/master/_imgs/what.jpg)
-
-**Source for graphics**: Ford, P., [_What is code?_](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/).
+**Source for graphics**: [Bellingcat](https://www.bellingcat.com)
