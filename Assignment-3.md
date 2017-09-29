@@ -31,6 +31,7 @@ Bellingcat takes advantage of open resource and social media to collect informat
 
 I have got used to checking the authenticity of information before I accepted or reflected, and I usually use search engine, most of rumors or fake news are rough so they are easy to be revealed, but some conspiracies might be more complex and hidden deeply, especially when they involved with government and politics, I think this platform will be very helpful when I want to investigate a social issue, it also inspired me various methods to approach data on internet which will benefit my research.
 
+However, I hope they can improve their user's experience, I did not feel this is very friendly platform because there is almost no interaction on the website. Most articles have merely several comments, seems not enough people care about these issues. The similar investigations also happened in China frequently, even though the investigators didn't have a platform, they just publicized the process on social media and it drew thousands of people's attention and anticipation, hence the investigation itself driven a huge social impact. So I think Bellingcat should do more to engage visitors and promote its educational effect and social impact.
 
 ## RESOURCES
 
