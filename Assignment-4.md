@@ -23,7 +23,14 @@ how you expect your audience to engage with those data.
 
 I chose the dataset of death row information from Texas Department of Criminal Justice, in which the institution placed the last words of every inmate executed since 1984 till the recent. I am always curious about what would people say if they knew they were going to die very soon, especially when they were serious criminals, that made the moment more dramatic. I know this is a very heavy topic, most of those offenders murdered someone and caused huge trauma to the victims' family, then they were sentenced and executed, left huge trauma to their family and the society as well, from any point of view, they were tragedies. 
 
-Through the offender information, I could roughly know who they are, what they look like and what they did. When I read the summary of the incident, I felt horrific. They were like pure evils that took innocent people's lives, men, and women, young girls or even children. I could hardly imagine how a normal human could do these dehumanizing things. But the last statements they said represented a totally different profile of them. There are 4 words mentioned by them the most frequently: _Sorry_
+Through the offender information, I could roughly know who they are, what they look like and what they did. When I read the summary of the incident, I felt horrific. They were like pure evils that took innocent people's lives, they killed men, and women, young girls or even children. I could hardly imagine how a normal human could do these dehumanizing things. But the last statements they said representing a totally different profile of them. There are 4 words mentioned by them the most frequently: _Sorry_, they apologized to the victim's family. _Love_, they expressed love to their family members and friends, _Peace_, they hoped to stay inner peace by themselves, and _God/Jesus_, they prayed to God for mercy and acceptance. 
+
+Honestly, the last statements arose my empathy and made me feel that humanity returns. The death penalty is still highly controversial, I admit that these serious criminals should take the responsibility and pay a heavy price for what they did, but I'd like to see there is still a bright spot in their hearts, rather than pure darkness. 
+
+On the other hand, I think every human might claim the similar 4 things when we face impending death, in the last moment of life, we will finally recognize what is the most important for us.
+
+So I think it might be meaningful to 
+ 
 
 
 
