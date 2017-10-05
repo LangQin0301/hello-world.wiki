@@ -1,0 +1,40 @@
+
+### 10/5/17
+### Lang Qin
+### Metrics + Data Visualization I
+### Find datasets
+
+## INTRODUCTION
+
+Consider if you could develop a visualization to support that topic, or study it further. Consider what open data sources you could use (see those listed in the readings above); consider what closed data sources you might try to solicit (check out this Five Minute Field Guide to find data relevant to your idea).
+
+Try to find one or two datasets that suit a narrative or argument you'd like to build. Write 1-3 paragraphs about:
+
+what datasets you chose
+why you chose them
+what story you might like to tell
+what type of data you have (time-series, geospatial, graph data)?
+how you expect your audience to engage with those data.
+
+
+
+## ANALYSIS
+
+
+I chose the dataset of death row information from Texas Department of Criminal Justice, in which the institution placed the last words of every inmate executed since 1984 till the recent. I am always curious about what would people say if they knew they were going to die very soon, especially when they were serious criminals, that made the moment more dramatic. I know this is a very heavy topic, most of those offenders murdered someone and caused huge trauma to the victims' family, then they were sentenced and executed, left huge trauma to their family and the society as well, from any point of view, they were tragedies. 
+
+Through the offender information, I could roughly know who they are, what they look like and what they did. When I read the summary of the incident, I felt horrific. They were like pure evils that took innocent people's lives, men, and women, young girls or even children. I could hardly imagine how a normal human could do these dehumanizing things. But the last statements they said represented a totally different profile of them. There are 4 words mentioned by them the most frequently: _Sorry_
+
+
+
+## RESOURCES
+
+
+* [Bellingcat](https://www.bellingcat.com)
+* [Imgur](https://imgur.com/a/q68Cv)
+
+
+## IMAGE
+![Imgur](https://i.imgur.com/sJzNVsh.png)
+
+**Source for graphics**: [Bellingcat](https://www.bellingcat.com)
