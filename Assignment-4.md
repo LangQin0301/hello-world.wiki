@@ -29,7 +29,7 @@ Honestly, the last statements arose my empathy and made me feel that humanity re
 
 On the other hand, I think every human might claim the similar 4 things when we face impending death, in the last moment of life, we will finally recognize what is the most important for us.
 
-So I think it might be meaningful to 
+So I think it might be meaningful to portray their profile and tell their story. I hope that the audience sees their profile and last words first, then approach to their information and incident.
  
 
 
