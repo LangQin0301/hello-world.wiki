@@ -6,7 +6,9 @@
 
 ## INTRODUCTION
 
-In this assignment, I need to compare the Practice Files and the Completed Files from last week's course, find at least 3 things that are different between the practice and completed files, and analyze what they do to the resulting website.
+In this assignment, firstly I need to compare the Practice Files and the Completed Files from last week's course, find at least 3 things that are different between the practice and completed files, and analyze what they do to the resulting website.
+
+Secondly, I need to use these [practice files](http://bl.ocks.org/auremoser/2302e34cf80b55123564f96c351a3146) and modify them to create my own visualization with [RAW](http://rawgraphs.io). Attach those files (index.html, and styles, if any) to my gist.
 
 
 ## ANALYSIS
@@ -20,8 +22,9 @@ In this assignment, I need to compare the Practice Files and the Completed Files
 
 ## VISUALIZATION
 
-[Biggest cities per continent html & css file ](https://github.com/LangQin0301/gh-pages-demo)
+[The html & css files of Biggest cities per continent html & css file ](https://github.com/LangQin0301/gh-pages-demo)
 
+![Imgur](https://i.imgur.com/d92yr6J.png)
 
 ***
 
