@@ -15,7 +15,7 @@
 
 2. In the `index.html` within the practice files, the section of "Organizations" contains a list of links of organizations, for example, like `<a href="http://anitaborg.org/">Anita Borg Institute for Women and Technology</a>`. But in the `index.html` within the completed files, there is a code of `<<pseudo:before>></<pseudo:before>>` before the link, which changes the black dots to small red hearts on the web page.
 
-
+3.In the `styles.css` within the practice files, the division of header has the code of `#header {background-color: #009D92;padding: 10px;`, but in the `styles.css` within the completed files, the code becomes `header {background-color: #8063ac;padding: 61px;`, it changes the background color from green to purple, and changes the padding from 10px to 61px, hence the content is more centralized.
 
 
 ## RESOURCES
