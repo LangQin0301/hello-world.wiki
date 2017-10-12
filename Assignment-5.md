@@ -18,15 +18,27 @@ In this assignment, I need to compare the Practice Files and the Completed Files
 3. In the `styles.css` within the practice files, the division of header has the code of `#header {background-color: #009D92;padding: 10px;`, but in the `styles.css` within the completed files, the code becomes `header {background-color: #8063ac;padding: 61px;`, it changes the background color from green to purple, and changes the padding from 10px to 61px, hence the content is more centralized.
 
 
+## VISUALIZATION
+
+[Biggest cities per continent html & css file ](https://github.com/LangQin0301/gh-pages-demo)
+
+
+***
+
+
 ## RESOURCES
 
 * [Practice files](https://github.com/LangQin0301/practice/tree/master/stylesheets)
 * [Completed files](https://github.com/LangQin0301/completed/tree/master/stylesheets)
+* [RAW visualization template](http://bl.ocks.org/auremoser/2302e34cf80b55123564f96c351a3146)
+* [RAWGraphs](http://rawgraphs.io)
 
 ## IMAGE
 
 ![Imgur](https://i.imgur.com/utcw0tp.png)
 ![Imgur](https://i.imgur.com/HkUKLWZ.png)
+
 **Source for graphics**: 
 * [Practice webpage](https://langqin0301.github.io/practice/#)
 * [Completed webpage](https://langqin0301.github.io/completed/#organizations)
+* [RAWGraphs](http://rawgraphs.io)
