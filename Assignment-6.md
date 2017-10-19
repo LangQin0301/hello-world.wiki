@@ -15,7 +15,7 @@ Finally, I need to use the practice exercise to defend my pitch with a prototype
 
 ![Imgur](https://i.imgur.com/NIRM1A7.png)
 
-[U.S. Crime Rate](https://data.opendatasoft.com/explore/dataset/us-crime-rate@public/)
+[U.S. Crime Rate data](https://data.opendatasoft.com/explore/dataset/us-crime-rate@public/)
 
 I found time-series data of the US crime rate from the FBI, which consist of numbers of criminal offenses by category, by year, and the rate is per 100,000 Inhabitants. 
 The data range from 1998 to 2012, and they are classified into nine categories, which are Violent crime, Murder and nonnegligent manslaughter, Rape, Robbery, Aggravated assault, Property crime, Burglary, Larceny-theft, and Motor vehicle theft, every category contains the exact number of crimes and the rate. The overall population is also provided.
