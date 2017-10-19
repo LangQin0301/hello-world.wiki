@@ -6,14 +6,14 @@
 
 ## INTRODUCTION
 
-Find some time-series or statistical data.
-Think about the narrative that you might build around it.
-Write a pitch (< 3 ¶s) explaining your story and linking to the data.
-Defend your pitch in a few short arguments, describing the format of your data, and what tools/languages you would use to explore and visualize it.
-Use your practice exercise to defend your pitch with a prototype, or test your data with RAW.
+In this assignment, I need to find some time-series or statistical data, think about the narrative that I will build around it, and write a pitch explaining the story and linking to the data.
+Moreover, I need to defend my pitch in a few short arguments, describing the format of your data, and what tools/languages I will use to explore and visualize it.
+Finally, I need to use the practice exercise to defend my pitch with a prototype.
 
 
 ## ANALYSIS
+
+![Imgur](https://i.imgur.com/NIRM1A7.png)
 
 [U.S. Crime Rate](https://data.opendatasoft.com/explore/dataset/us-crime-rate@public/)
 
@@ -30,17 +30,15 @@ I also noticed that for some certain crimes, they had an obvious rise around 200
 
 Hence, I want to use year as X-axis, and rate as Y-axis and overlap all the curves of different kinds of crime rate together to show their patterns, and use Html, CSS and Javascript to visualize it.
 
+Here is the link of the prototype:
+
+[Time series data files](https://github.com/LangQin0301/Time-series-data)
+
+![Imgur](https://i.imgur.com/1Cgskvr.png)
+
 ## RESOURCES
 
 * [U.S. recession fuels crime rise](https://www.reuters.com/article/us-usa-economy-crime/u-s-recession-fuels-crime-rise-police-chiefs-say-idUSTRE50Q6FR20090127)
 * [Economic crises may trigger rise in crime](http://www.unodc.org/unodc/en/frontpage/2012/February/economic-crises-can-trigger-rise-in-crime.html)
-* [RAWGraphs](http://rawgraphs.io)
-
-## IMAGE
-
-
-
-**Source for graphics**: 
-* [Practice webpage](https://langqin0301.github.io/practice/#)
-* [Completed webpage](https://langqin0301.github.io/completed/#organizations)
-* [RAWGraphs](http://rawgraphs.io)
+* [U.S. Crime Rate](https://data.opendatasoft.com/explore/dataset/us-crime-rate@public/)
+* [Practice file](http://bl.ocks.org/auremoser/0d84614ac07aaa47e803)
