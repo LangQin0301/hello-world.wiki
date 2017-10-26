@@ -24,17 +24,21 @@ Although I learned that the situation in the US is very different before I came,
 
 Despite the normalization of firearms in American society, I occasionally heard of gun violence tragedies through my last academic year. Till recently, the astounding Las Vegas shooting happened, which arose an outcry of gun control again. I had some discussions with American students about the issue, and I learned The Second Amendment to the United States Constitution which admitted the right of the people to keep and bear Arms ，then understood why it is so hard to reinforce gun control regulation. And many gun rights proponents say the statistics of rampant gun violence do not indicate a cause-and-effect relationship and note that the rates of gun homicide and other gun crimes in the United States have dropped since highs in the early 1990s.
 
-After all, this is a tough issue, which has cost and will cost many innocent people's lives. So I want to use this data to show the geographical distribution of the mass shootings in the US, combined with the information of the state's gun regulation, as well as the population, gun owning rates and selling rates, and shooter's information. I also want to include links to the relevant news of the incidents since I think it's important for audiences to know what exactly happened there, and whether the local regulation should be improved, this map can be useful for gun control advocacy, or just for long-term memory, because these tragedies shouldn't be forgotten.
+After all, this is a tough issue, which has cost and will cost many innocent people's lives. So I want to use this data to show the geographical distribution of the mass shootings in the US, combined with the number of victimes, I also want to include information about the state's gun regulation, as well as the population, gun owning rates and selling rates, and shooter's information and their experience. Moreover, I want to add links to the relevant news of the incidents since I think it's important for audiences to know what exactly happened there, and whether the local regulation should be improved, this map can be useful for gun control advocacy, or just for long-term memory, because these tragedies shouldn't be forgotten.
 
 
 
+I want to try Carto to make this map, and this is my prototype:
 
-Here is the link of the prototype:
+[Mass Shootings in America](https://lang.carto.com/builder/a27da424-ee1d-44c4-a586-ad0d28288310/embed)
+
+
+
 
 
 
 ## RESOURCES
-
+* [Carto](https://carto.com)
 * [U.S. Gun Policy: Global Comparisons](https://www.cfr.org/backgrounder/us-gun-policy-global-comparisons)
 * [Standford libraries](https://library.stanford.edu/projects/mass-shootings-america)
 * [Online mapping for beginners](https://carto.com/academy/courses/beginners-course/)
