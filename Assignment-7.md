@@ -13,6 +13,8 @@ I also need to defend the pitch in a few short arguments, describing the format 
 
 ## ANALYSIS
 
+![Imgur](https://i.imgur.com/B3sSpsp.jpg)
+Bullets of different calibers stand on a table. December 2013. (Daniel Becerril/Reuters)
 
 [Mass shootings in America](https://data.opendatasoft.com/explore/dataset/mass-shootings-in-america%40public/information/?sort=date&location=3,44.27667,-100.89844&basemap=mapbox.light)
 
@@ -33,7 +35,7 @@ I want to try Carto to make this map, and this is my prototype:
 [Mass Shootings in America](https://lang.carto.com/builder/a27da424-ee1d-44c4-a586-ad0d28288310/embed)
 
 
-
+![Imgur](https://i.imgur.com/yXYr7eM.png)
 
 
 
