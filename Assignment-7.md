@@ -16,6 +16,7 @@ I also need to defend the pitch in a few short arguments, describing the format 
 ![Imgur](https://i.imgur.com/B3sSpsp.jpg)
 
 _Bullets of different calibers stand on a table. December 2013. (Daniel Becerril/Reuters)_
+**Source for graphics**: [U.S. Gun Policy](https://www.cfr.org/backgrounder/us-gun-policy-global-comparisons)
 
 [Mass shootings in America](https://data.opendatasoft.com/explore/dataset/mass-shootings-in-america%40public/information/?sort=date&location=3,44.27667,-100.89844&basemap=mapbox.light)
 
