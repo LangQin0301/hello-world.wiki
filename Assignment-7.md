@@ -19,6 +19,9 @@ Use your practice exercise to defend your pitch with a prototype.
 
 The Stanford Mass Shootings of America (MSA) data is a curated set of spatial and temporal data about mass shootings in America, taken from online media sources. It is an attempt to facilitate research on gun violence in the US by making raw data more accessible.
 
+I am very interested in gun violence and gun policy in the US. Because, in China where I came from, the government strictly prohibited civilian-owned guns and firearm deals in any form, it's violating laws if you buy or hold any firearms, as far as I know, we almost didn't have gun violence, especially mass shootings in the history after new China established in 1949.
+
+
 
 
 Here is the link of the prototype:
