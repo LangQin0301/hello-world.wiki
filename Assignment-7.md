@@ -45,6 +45,7 @@ I want to try Carto to make this map, and this is my prototype:
 
 
 ## RESOURCES
+* [OpenDataSoft](https://data.opendatasoft.com/pages/home/)
 * [Carto](https://carto.com)
 * [U.S. Gun Policy: Global Comparisons](https://www.cfr.org/backgrounder/us-gun-policy-global-comparisons)
 * [Standford libraries](https://library.stanford.edu/projects/mass-shootings-america)
