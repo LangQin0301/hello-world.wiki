@@ -27,10 +27,10 @@ My sketches of the data visualization are based on the last assignment regarding
 1.What are you going to do with that degree?
 [Jobs by college major](http://benschmidt.org/jobs/)
 
-1.Income and Employment in the United States, 2004-2008
+2.Income and Employment in the United States, 2004-2008
 [Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
 
-1.People with certain professions tend to marry others with a given profession.
+3.People with certain professions tend to marry others with a given profession.
 [Who marries who, by profession](https://flowingdata.com/2016/02/12/who-marries-who-by-profession/)
 
 ## RESOURCES
