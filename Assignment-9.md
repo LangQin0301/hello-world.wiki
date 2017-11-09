@@ -6,9 +6,7 @@
 
 ## INTRODUCTION
 
-Make a few sketches of the data visualizations that might suit your project, take a photo of those sketches and create a style guide or swatch board (with color palette, fonts, layout indications) in a gist. These can build on your prototype time-series, mapping, or graph visualizations from previous weeks, but should reflect your "ideal" layout and not be limited to what you were able to accomplish in previous weeks.
-
-It doesn't have to be as detailed as this one but it should have a few main sections:
+I this assignment, I need to make a few sketches of the data visualizations that might suit my project, take a photo of those sketches and create a style guide or swatch board (with color palette, fonts, layout indications) in a gist. It should have a few main sections:
 
 Colors (hex values chosen)
 Fonts
