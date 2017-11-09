@@ -22,16 +22,25 @@ Description of the concept and larger narrative - what aspects of your data will
 ![Imgur](https://i.imgur.com/w9GJStJ.jpg)
 ![Imgur](https://i.imgur.com/dtrvPBS.jpg)
 
-My sketches of the data visualization are based on the last assignment regarding jobs. I want to combined 3 data sets together and tell a story about to what extent our majors chose in college can decide our lives. My 3 data sets are as follows:
+My sketches of the data visualization are based on the last assignment regarding jobs. I want to combined the 3 data sets together and tell a story about to what extent our majors chose in college can decide our lives. My 3 data sets are as follows:
+
 
 1.What are you going to do with that degree?
 [Jobs by college major](http://benschmidt.org/jobs/)
 
+![Imgur](https://i.imgur.com/UuWD5Q1.png)
+
+This is a visualization of how college majors relate to professions, based on data from the American Community Survey. On the left are the largest college majors; to the right are the most common professions.The width of each stream shows how many people with that major are in that field. This visualization provides a quick way to see, for example, what jobs history majors ended up in. 
+
 2.Income and Employment in the United States, 2004-2008
 [Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
 
+This map layer portrays 2004-2008 per capita personal income, annual number of full-time and part-time jobs, average wage per job in dollars, population, and per capita number of jobs for counties in the United States.
+
 3.People with certain professions tend to marry others with a given profession.
 [Who marries who, by profession](https://flowingdata.com/2016/02/12/who-marries-who-by-profession/)
+
+When it comes to falling in love, it’s not just fate that brings people together—sometimes it’s their jobs. This visualization visualized data from the U.S. Census Bureau’s 2014 American Community Survey—which covers 3.5 million households—to find out how people are pairing up.
 
 ## RESOURCES
 * [OpenDataSoft](https://data.opendatasoft.com/pages/home/)
