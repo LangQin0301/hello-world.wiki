@@ -51,7 +51,7 @@ My idea is to combine the 3 datasets and visualize the whole journey for prospec
 
 So, I want to make this visualization helping people to set up an expectation about their college major, so they can foresee what kind of life they most likely to have.
 
-Regarding my sketches, I was inspired by the visualization [Jobs by College Major](http://benschmidt.org/jobs/), I want to make 3 columns which are College Major, Job/Profession, and Possible Partner. The little icon of walking man represents a prospective student who is going to attend college. If you click one of the majors listed, then several paths will emerge and lead you to jobs that you likely end up in, the width of each path shows the percentage of history students who ended up in this job. Simultaneously, each job which shows up will tell you the employment rate and income level.
+Regarding my sketches, I was inspired by the visualization [Jobs by College Major](http://benschmidt.org/jobs/), I want to make 3 columns which are College Major, Job/Profession, and Possible Partner. The little icon of walking man represents a prospective student who is going to attend college. If you click one of the majors listed, then several paths will emerge and lead you to jobs that you likely end up in, the width of each path shows the percentage of history students who with that major ended up in this job. Simultaneously, each job which shows up will tell you the employment rate and income level.
 
 Similarly, the paths from Job/Profession to Possible Partner works in the same way, based on the theory that people with certain professions tend to marry others with a given profession, you will see the possibilities of your marriage.
 
