@@ -58,7 +58,7 @@ Similarly, the paths from Job/Profession to Possible Partner works in the same w
 ## STYLE GUIDE 
 
 ![Imgur](https://i.imgur.com/hAO9lEW.jpg)
-
+![Imgur](https://i.imgur.com/CWYSOUg.jpg)
 ## RESOURCES
 * [Jobs by college major](http://benschmidt.org/jobs/)
 * [Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
