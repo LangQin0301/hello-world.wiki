@@ -1,8 +1,8 @@
 
-### 10/26/17
+### 11/2/17
 ### Lang Qin
 ### Metrics + Data Visualization I
-### Prototype a map visulization
+### Network/Graph data 
 
 ## INTRODUCTION
 
