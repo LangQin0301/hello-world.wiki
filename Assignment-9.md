@@ -42,10 +42,16 @@ This map layer portrays 2004-2008 per capita personal income, annual number of f
 
 When it comes to falling in love, it’s not just fate that brings people together—sometimes it’s their jobs. This visualization visualized data from the U.S. Census Bureau’s 2014 American Community Survey—which covers 3.5 million households—to find out how people are pairing up.
 
-
+## SKETCHES
 
 ![Imgur](https://i.imgur.com/w9GJStJ.jpg)
 ![Imgur](https://i.imgur.com/dtrvPBS.jpg)
+
+My idea is to combine the 3 datasets and visualize the whole journey for prospective students to see possibilities for their future. Choosing college major could play a significant role in their future professions, lay the foundation of their opportunity for employment and income rate, and even influence their marriage. Hence, choosing college major is a big issue for every student and their family, but how can we see the big picture and know how it will influence their whole lives? Before attending college, those students are 16-20 years old teenagers without enough social experience and self-understanding, it's hard for them to make a life-influenced decision at such early stage. 
+
+So, I want to make this visualization helping people to set up an expectation about their college major, so they can foresee what kind of life they most likely to have.
+
+I was inspired by the visulization [Jobs by College Major](http://benschmidt.org/jobs/)
 
 
 ## RESOURCES
