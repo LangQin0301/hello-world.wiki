@@ -22,16 +22,13 @@ Description of the concept and larger narrative - what aspects of your data will
 ![Imgur](https://i.imgur.com/w9GJStJ.jpg)
 ![Imgur](https://i.imgur.com/dtrvPBS.jpg)
 
-My 
+My sketches of the data visualization are based on the last assignment regarding jobs. I want to combined 3 data sets together and tell a story about to what extent our majors chose in college can decide our lives. My 3 data sets are as follows:
 
-What are you going to do with that degree?
-[Jobs by college major](http://benschmidt.org/jobs/)
+1. What are you going to do with that degree?[Jobs by college major](http://benschmidt.org/jobs/)
 
-Income and Employment in the United States, 2004-2008
-[Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
+1. Income and Employment in the United States, 2004-2008[Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
 
-People with certain professions tend to marry others with a given profession.
-[Who marries who, by profession](https://flowingdata.com/2016/02/12/who-marries-who-by-profession/)
+1. People with certain professions tend to marry others with a given profession.[Who marries who, by profession](https://flowingdata.com/2016/02/12/who-marries-who-by-profession/)
 
 ## RESOURCES
 * [OpenDataSoft](https://data.opendatasoft.com/pages/home/)
