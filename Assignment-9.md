@@ -57,8 +57,7 @@ Similarly, the paths from Job/Profession to Possible Partner works in the same w
 
 
 ## RESOURCES
-* [OpenDataSoft](https://data.opendatasoft.com/pages/home/)
-* [Carto](https://carto.com)
-* [U.S. Gun Policy: Global Comparisons](https://www.cfr.org/backgrounder/us-gun-policy-global-comparisons)
-* [Standford libraries](https://library.stanford.edu/projects/mass-shootings-america)
-* [Online mapping for beginners](https://carto.com/academy/courses/beginners-course/)
+* [Jobs by college major](http://benschmidt.org/jobs/)
+* [Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
+* [Who marries who, by profession](https://flowingdata.com/2016/02/12/who-marries-who-by-profession/)
+* [The Sunlight Foundation’s Data Visualization Style Guidelines](https://github.com/amycesal/dataviz-style-guide/blob/master/Sunlight-StyleGuide-DataViz.pdf)
