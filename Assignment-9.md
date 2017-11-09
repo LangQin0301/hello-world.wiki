@@ -18,8 +18,8 @@ I this assignment, I need to make a few sketches of the data visualizations that
 ## ANALYSIS
 
 
-My sketches of the data visualization are based on the last assignment regarding jobs. I want to combine the 3 data sets and tell a story about to what extent our majors chosen in college can decide our lives. 
-My 3 data sets are as follows:
+My sketches of the data visualization are based on the last assignment regarding jobs. I want to combine the three data sets and tell a story about to what extent our majors chosen in college can decide our lives. 
+My three data sets are as follows:
 
 
 **1.What are you going to do with that degree?**
