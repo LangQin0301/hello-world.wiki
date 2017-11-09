@@ -55,7 +55,7 @@ Regarding my sketches, I was inspired by the visualization [Jobs by College Majo
 
 Similarly, the paths from Job/Profession to Possible Partner works in the same way, based on the theory that people with certain professions tend to marry others with a given profession, you will see the possibilities of your marriage.
 
-## style guide 
+## STYLE GUIDE 
 
 ![Imgur](https://i.imgur.com/hAO9lEW.jpg)
 
