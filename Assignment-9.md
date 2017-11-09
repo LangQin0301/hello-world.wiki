@@ -47,11 +47,13 @@ When it comes to falling in love, it’s not just fate that brings people togeth
 ![Imgur](https://i.imgur.com/w9GJStJ.jpg)
 ![Imgur](https://i.imgur.com/dtrvPBS.jpg)
 
-My idea is to combine the 3 datasets and visualize the whole journey for prospective students to see possibilities for their future. Choosing college major could play a significant role in their future professions, lay the foundation of their opportunity for employment and income rate, and even influence their marriage. Hence, choosing college major is a big issue for every student and their family, but how can we see the big picture and know how it will influence their whole lives? Before attending college, those students are 16-20 years old teenagers without enough social experience and self-understanding, it's hard for them to make a life-influenced decision at such early stage. 
+My idea is to combine the 3 datasets and visualize the whole journey for prospective students to see possibilities for their future. Choosing college major could play a significant role in their future professions, lay the foundation of their opportunity for employment and income level, and even influence their marriage. Hence, choosing college major is a big issue for every student and their family, but how can we see the big picture and know how it will influence their whole lives? Before attending college, those students are 16-20 years old teenagers without enough social experience and self-understanding, it's hard for them to make a life-influenced decision at such early stage. 
 
 So, I want to make this visualization helping people to set up an expectation about their college major, so they can foresee what kind of life they most likely to have.
 
-I was inspired by the visulization [Jobs by College Major](http://benschmidt.org/jobs/)
+Regarding my sketches, I was inspired by the visualization [Jobs by College Major](http://benschmidt.org/jobs/), I want to make 3 columns which are College Major, Job/Profession, and Possible Partner. The little icon of walking man represents a prospective student who is going to attend college. If you click one of the majors listed, then several paths will emerge and lead you to jobs that you likely end up in, the width of each path shows the percentage of history students who ended up in this job. Simultaneously, each job which shows up will tell you the employment rate and income level.
+
+Similarly, the paths from Job/Profession to Possible Partner works in the same way, based on the theory that people with certain professions tend to marry others with a given profession, you will see the possibilities of your marriage.
 
 
 ## RESOURCES
