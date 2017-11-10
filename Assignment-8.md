@@ -34,7 +34,7 @@ This map layer portrays 2004-2008 per capita personal income, annual number of f
 
 When it comes to falling in love, it’s not just fate that brings people together—sometimes it’s their jobs. This visualization visualized data from the U.S. Census Bureau’s 2014 American Community Survey—which covers 3.5 million households—to find out how people are pairing up.
 
-I think if I can combine these 3 datasets, I can visualize a complete journey for prospective students to see possibilities for their future, they will know what kind of profession they may undertake, how much income they may earn, even who they most likely meet for marriage.
+I think if I can combine these three datasets, I can visualize a complete journey for prospective students to see possibilities for their future, they will know what kind of profession they may undertake, how much income they may earn, even who they most likely meet for marriage.
 
 ## RESOURCES
 * [Jobs by college major](http://benschmidt.org/jobs/)
