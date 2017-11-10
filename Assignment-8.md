@@ -17,19 +17,24 @@ Hence, I felt that enough knowledge about the correlation between college major 
 
 In terms of my question, like to what extent our college majors can decide our lives, I found the following datasets:
 
-What are you going to do with that degree?
+**What are you going to do with that degree?**
 [Jobs by college major](http://benschmidt.org/jobs/)
 
+This is a visualization of how college majors relate to professions, based on data from the American Community Survey. On the left are the largest college majors; to the right are the most common professions.The width of each stream shows how many people with that major are in that field. This visualization provides a quick way to see, for example, what jobs history majors ended up in.
 
-Income and Employment in the United States, 2004-2008
+**Income and Employment in the United States, 2004-2008**
 [Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
 
-People with certain professions tend to marry others with a given profession.
+This map layer portrays 2004-2008 per capita personal income, annual number of full-time and part-time jobs, average wage per job in dollars, population, and per capita number of jobs for counties in the United States.
+
+**People with certain professions tend to marry others with a given profession.**
 [Who marries who, by profession](https://flowingdata.com/2016/02/12/who-marries-who-by-profession/)
 
+When it comes to falling in love, it’s not just fate that brings people together—sometimes it’s their jobs. This visualization visualized data from the U.S. Census Bureau’s 2014 American Community Survey—which covers 3.5 million households—to find out how people are pairing up.
+
+I think if I can combine these 3 datasets, I can visualize a complete journey for prospective students to see possibilities for their future, they will know what kind of profession they may undertake, how much income they may earn, even who they most likely meet for marriage.
+
 ## RESOURCES
-* [OpenDataSoft](https://data.opendatasoft.com/pages/home/)
-* [Carto](https://carto.com)
-* [U.S. Gun Policy: Global Comparisons](https://www.cfr.org/backgrounder/us-gun-policy-global-comparisons)
-* [Standford libraries](https://library.stanford.edu/projects/mass-shootings-america)
-* [Online mapping for beginners](https://carto.com/academy/courses/beginners-course/)
+* [Jobs by college major](http://benschmidt.org/jobs/)
+* [Income and Employment in the US](https://catalog.data.gov/dataset/income-and-employment-in-the-united-states-2004-2008-direct-download)
+* [Who marries who, by profession](https://flowingdata.com/2016/02/12/who-marries-who-by-profession/)
